@@ -303,7 +303,7 @@
 
     // CONFIGURAÇÃO DO SUPABASE
     const SUPABASE_URL = 'https://coeqgbxxxwvlprdwrkqp.supabase.co';
-    const SUPABASE_ANON_KEY = 'sb_publishable_Csi4t6CSdeg8Ymems-udEg_FML2YH...';
+    const SUPABASE_ANON_KEY = 'sb_publishable_Csi4t6CSdeg8Ymems-udEg_FML2YHCm';
 
     const supabase = window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
 
@@ -455,51 +455,51 @@
     initApp();
   </script>
 
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 <!-- INICIO 📸 📸 📸 DESTAQUE EXCLUSIVO ULTRA PREMIUM -->
 <section id="album-cozinha" style="max-width:1300px;margin:60px auto 40px auto;padding:0 20px;font-family:sans-serif;">
@@ -554,11 +554,11 @@
   </div>
 </section>
 <!-- FIM 📸 📸 📸 DESTAQUE EXCLUSIVO ULTRA PREMIUM -->
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+
+
 
 
 
@@ -753,8 +753,8 @@
   } catch (ex) {}
 })();
 </script>
-</body>
-</html>
+
+
 
 
 
@@ -858,190 +858,8 @@
 
   setTimeout(() => clearInterval(restauracaoTopoOficial), 6000);
 </script>
-<style id="estilo-circulo-logo">
-  .logo-brasao-ativo {
-      background-image: url('assets/brand/logo-cp.svg?v=3') !important;
-      background-size: cover !important;
-      background-position: center !important;
-      background-repeat: no-repeat !important;
-      background-color: #05070a !important;
-      border: 1.5px solid #d4af37 !important;
-      box-shadow: 0 0 14px rgba(212, 175, 55, 0.45) !important;
-  }
-</style>
-<script id="script-logo-fixo">
-  (function preencherCirculoLogo() {
-    let tentativas = 0;
-    let timer = setInterval(() => {
-      tentativas++;
-      // Procura qualquer elemento no topo que contenha "PROFITTER" (ignorando maiúsculas/minúsculas)
-      const todos = Array.from(document.querySelectorAll('header *, nav *, a *, div'));
-      const elTexto = todos.find(el => el.children.length === 0 && /PROFITTER/i.test(el.textContent || ''));
-      
-      if (elTexto) {
-        // Sobe na estrutura do menu para localizar a moldura redonda ao lado do título
-        let blocoMarca = elTexto.closest('a') || elTexto.parentElement.parentElement;
-        if (blocoMarca) {
-          const candidatos = Array.from(blocoMarca.querySelectorAll('div, span, img'));
-          const circulo = candidatos.find(c => {
-            const st = window.getComputedStyle(c);
-            const rect = c.getBoundingClientRect();
-            return (st.borderRadius && st.borderRadius !== '0px') && rect.width >= 28 && rect.width <= 80 && Math.abs(rect.width - rect.height) <= 6;
-          });
-          
-          if (circulo) {
-            circulo.classList.add('logo-brasao-ativo');
-            circulo.innerHTML = '<img src="assets/brand/logo-cp.svg?v=3" alt="Chácara Profitter" style="width:100%;height:100%;object-fit:cover;border-radius:9999px;display:block;" />';
-            clearInterval(timer);
-          }
-        }
-      }
-      if (tentativas > 25) clearInterval(timer);
-    }, 200);
-  })();
-</script>
-<style id="estilo-bloqueio-quantico">
-  .painel-quantico-oculto {
-    display: none !important;
-    visibility: hidden !important;
-    pointer-events: none !important;
-  }
-</style>
-<script id="script-auth-quantico-blindado">
-(function() {
-  try {
-    var ADMIN_PERMITIDO = "sidneyjer68@gmail.com";
-    var SENHA_MESTRA = "Cielo2@26";
-    var CHAVE_SESSAO = "cp_admin_auth_token_seguro";
-
-    function isLogado() {
-      try {
-        var atual = (localStorage.getItem(CHAVE_SESSAO) || "").trim();
-        return atual === "AUTORIZADO_COM_SUCESSO_CP";
-      } catch (e) { return false; }
-    }
-
-    function aplicarVisibilidade() {
-      try {
-        var logado = isLogado();
-        var botoes = document.querySelectorAll("button, a");
-        for (var i = 0; i < botoes.length; i++) {
-          var b = botoes[i];
-          var txt = (b.textContent || "").toUpperCase();
-
-          if (txt.indexOf("PAINEL QUÂNTICO") !== -1 || txt.indexOf("PAINEL QUANTICO") !== -1) {
-            if (logado) {
-              b.classList.remove("painel-quantico-oculto");
-            } else {
-              b.classList.add("painel-quantico-oculto");
-            }
-          }
-
-          var txtMin = (b.textContent || "").trim().toLowerCase();
-          if (txtMin === "login google" && logado) {
-            b.textContent = "⚡ Admin Ativo (Sair)";
-            b.style.borderColor = "#d4af37";
-          } else if (txtMin === "⚡ admin ativo (sair)" && !logado) {
-            b.textContent = "Login Google";
-          }
-        }
-      } catch (err) {}
-    }
-
-    function abrirModalAutenticacao() {
-      var antigo = document.getElementById("modal-auth-cp-seguro");
-      if (antigo) antigo.remove();
-
-      var overlay = document.createElement("div");
-      overlay.id = "modal-auth-cp-seguro";
-      overlay.style.cssText = "position:fixed;inset:0;background:rgba(0,0,0,0.92);backdrop-filter:blur(8px);z-index:2147483647;display:flex;align-items:center;justify-content:center;padding:20px;font-family:Arial,sans-serif;";
-
-      overlay.innerHTML = '<div style="background:#080b11;border:1.5px solid #d4af37;border-radius:16px;max-width:390px;width:100%;padding:32px 24px;box-shadow:0 0 50px rgba(212,175,55,0.25);text-align:center;color:#fff;position:relative;">'
-        + '<button id="fechar-modal-cp" type="button" style="position:absolute;top:10px;right:14px;background:none;border:none;color:#888;font-size:24px;cursor:pointer;">&times;</button>'
-        + '<div style="width:52px;height:52px;margin:0 auto 16px;background:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 15px rgba(0,0,0,0.5);">'
-        + '<svg width="28" height="28" viewBox="0 0 48 48"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>'
-        + '</div>'
-        + '<h3 style="margin:0 0 6px;font-size:19px;color:#f3e5ab;font-family:Georgia,serif;">Segurança Máxima</h3>'
-        + '<p style="margin:0 0 18px;font-size:13px;color:#9da5b4;line-height:1.4;">Insira o e-mail e a Senha Mestra de Administrador:</p>'
-        + '<input id="input-email-admin-cp" type="email" value="sidneyjer68@gmail.com" style="width:100%;box-sizing:border-box;padding:11px 14px;border-radius:10px;border:1px solid rgba(212,175,55,0.4);background:#111722;color:#fff;font-size:14px;margin-bottom:10px;outline:none;text-align:center;" />'
-        + '<div style="position:relative;width:100%;margin-bottom:12px;">'
-        + '<input id="input-senha-admin-cp" type="password" placeholder="Senha Mestra..." style="width:100%;box-sizing:border-box;padding:11px 40px 11px 14px;border-radius:10px;border:1px solid rgba(212,175,55,0.4);background:#111722;color:#fff;font-size:14px;outline:none;text-align:center;" />'
-        + '<span id="toggle-olho-senha" style="position:absolute;right:12px;top:50%;transform:translateY(-50%);cursor:pointer;font-size:16px;user-select:none;" title="Mostrar/Ocultar Senha">👁️</span>'
-        + '</div>'
-        + '<div id="erro-msg-cp" style="color:#ff6b6b;font-size:12px;margin-bottom:12px;display:none;">❌ Credenciais ou Senha Mestra incorretas.</div>'
-        + '<button id="btn-confirma-cp" type="button" style="width:100%;padding:13px;border-radius:999px;border:none;background:linear-gradient(135deg,#f9e498,#d4af37,#9a7b1c);color:#05070a;font-weight:bold;font-size:14px;cursor:pointer;box-shadow:0 4px 15px rgba(212,175,55,0.3);">AUTENTICAR COM SENHA MESTRA</button>'
-        + '</div>';
-
-      document.body.appendChild(overlay);
-
-      var inputEmail = document.getElementById("input-email-admin-cp");
-      var inputSenha = document.getElementById("input-senha-admin-cp");
-      var olhoBtn = document.getElementById("toggle-olho-senha");
-      var erro = document.getElementById("erro-msg-cp");
-      
-      setTimeout(function() { inputSenha.focus(); }, 100);
-
-      // Evento de clique para o ícone do olho
-      olhoBtn.onclick = function() {
-        if (inputSenha.type === "password") {
-          inputSenha.type = "text";
-          olhoBtn.textContent = "🙈";
-        } else {
-          inputSenha.type = "password";
-          olhoBtn.textContent = "👁️";
-        }
-      };
-
-      function processarLogin() {
-        var emailVal = (inputEmail.value || "").trim().toLowerCase();
-        var senhaVal = (inputSenha.value || "").trim();
-
-        if (emailVal === ADMIN_PERMITIDO && senhaVal === SENHA_MESTRA) {
-          localStorage.setItem(CHAVE_SESSAO, "AUTORIZADO_COM_SUCESSO_CP");
-          overlay.remove();
-          aplicarVisibilidade();
-        } else {
-          erro.style.display = "block";
-          inputSenha.style.borderColor = "#ff4d4d";
-          inputSenha.value = "";
-          inputSenha.focus();
-        }
-      }
-
-      document.getElementById("btn-confirma-cp").onclick = processarLogin;
-      inputSenha.onkeydown = function(e) { if (e.key === "Enter") processarLogin(); };
-      document.getElementById("fechar-modal-cp").onclick = function() { overlay.remove(); };
-    }
-
-    window.addEventListener("click", function(e) {
-      try {
-        var btn = e.target.closest ? e.target.closest("button, a") : null;
-        if (!btn) return;
-        var t = (btn.textContent || "").trim().toLowerCase();
-
-        if (t === "login google" || t === "⚡ admin ativo (sair)") {
-          e.preventDefault();
-          e.stopPropagation();
-
-          if (isLogado()) {
-            if (confirm("Encerrar sessão de Administrador e ocultar o Painel Quântico?")) {
-              localStorage.removeItem(CHAVE_SESSAO);
-              aplicarVisibilidade();
-            }
-          } else {
-            abrirModalAutenticacao();
-          }
-        }
-      } catch (err) {}
-    }, true);
-
-    setTimeout(aplicarVisibilidade, 300);
-    setInterval(aplicarVisibilidade, 2000);
-  } catch (ex) {}
-})();
-</script>
 </body>
-
+</html>
 
 
 
